@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Christmas Magic",
+  "description": "A 3D interactive particle system featuring a magical Christmas tree and photo gallery, controlled by hand gestures or mouse interactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
